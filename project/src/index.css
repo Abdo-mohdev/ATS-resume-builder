@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply font-sans text-primary-900 bg-white antialiased; line-height: 1.5; }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.2; }
+  *:focus-visible { @apply outline-2 outline-offset-2 outline-primary-500; }
+}
+
+@layer components {
+  .glass { @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-glass; }
+  .gradient-text { @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-700 to-secondary-600; }
+  .skeleton { @apply bg-gradient-to-r from-gray-200 via-gray-100 to-gray-200 bg-[length:200%_100%] animate-shimmer rounded; }
+}
+
+@layer utilities {
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+}
